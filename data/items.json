@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "title": "Веб-сайт портфоліо",
+    "category": "web",
+    "description": "Сучасний адаптивний дизайн для фрілансера або фотографа.",
+    "price": 1200,
+    "image": "https://placehold.co/300x200/2c3e50/ffffff?text=Portfolio+Web"
+  },
+  {
+    "id": 2,
+    "title": "Мобільний додаток Фітнес",
+    "category": "mobile",
+    "description": "Трекер активності та щоденник харчування для iOS/Android.",
+    "price": 2500,
+    "image": "https://placehold.co/300x200/e74c3c/ffffff?text=Fitness+App"
+  },
+  {
+    "id": 3,
+    "title": "Логотип для бренду",
+    "category": "design",
+    "description": "Розробка мінімалістичного логотипу та фірмового стилю.",
+    "price": 800,
+    "image": "https://placehold.co/300x200/f1c40f/333333?text=Logo+Design"
+  },
+  {
+    "id": 4,
+    "title": "Інтернет-магазин одягу",
+    "category": "web",
+    "description": "Платформа з кошиком, оплатою та каталогом товарів.",
+    "price": 4500,
+    "image": "https://placehold.co/300x200/9b59b6/ffffff?text=E-commerce"
+  },
+  {
+    "id": 5,
+    "title": "Додаток для медитації",
+    "category": "mobile",
+    "description": "Аудіо-курси та таймер для релаксації з приємним інтерфейсом.",
+    "price": 1800,
+    "image": "https://placehold.co/300x200/1abc9c/ffffff?text=Zen+App"
+  },
+  {
+    "id": 6,
+    "title": "Дизайн мобільного меню",
+    "category": "design",
+    "description": "Проектування зручної навігації для великих застосунків.",
+    "price": 600,
+    "image": "https://placehold.co/300x200/34495e/ffffff?text=UI+UX+Menu"
+  },
+  {
+    "id": 7,
+    "title": "Корпоративний портал",
+    "category": "web",
+    "description": "Система внутрішньої комунікації для великих компаній.",
+    "price": 7000,
+    "image": "https://placehold.co/300x200/3498db/ffffff?text=Corporate+Web"
+  },
+  {
+    "id": 8,
+    "title": "Додаток Smart Home",
+    "category": "mobile",
+    "description": "Керування освітленням та температурою в домі зі смартфона.",
+    "price": 3200,
+    "image": "https://placehold.co/300x200/d35400/ffffff?text=Smart+Home"
+  },
+  {
+    "id": 9,
+    "title": "Лендинг для стартапу",
+    "category": "web",
+    "description": "Односторінковий сайт з високою конверсією та анімаціями.",
+    "price": 1500,
+    "image": "https://placehold.co/300x200/27ae60/ffffff?text=Startup+Landing"
+  },
+  {
+    "id": 10,
+    "title": "Редизайн сайту банку",
+    "category": "design",
+    "description": "Повне оновлення візуальної частини та покращення UX.",
+    "price": 5000,
+    "image": "https://placehold.co/300x200/7f8c8d/ffffff?text=Bank+Redesign"
+  }
+]

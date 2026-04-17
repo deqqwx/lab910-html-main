@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Мій перший мінісайт на HTML5" />
+  <title>Мій перший HTML-сайт</title>
+
+  <link rel="stylesheet" href="./styles/style.css">
+  <link rel="stylesheet" href="./styles/responsive.css">
+
+  <script src="./js/main.js" defer></script>
+</head>
+
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      
+      <button id="themeBtn" class="theme-toggle" aria-label="Перемкнути тему">
+        <div class="sun-moon-container">
+          <div class="sun-beams"></div>
+          <div class="sun-main"></div>
+        </div>
+      </button>
+
+      <nav>
+        <ul class="nav-list">
+          <li><a href="./index.html">Головна</a></li>
+          <li><a href="./pages/about.html">Про мене</a></li>
+          <li><a href="./pages/catalog.html">Каталог</a></li> 
+          <li><a href="./pages/contact.html">Контакти</a></li>
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section class="section">
+      <h1>Мій перший HTML-сайт Дмитро Євтушенко</h1>
+
+      <h2>Короткий опис</h2>
+      <p>
+        Це навчальна сторінка, де я треную базову структуру HTML-документа.
+        Тут є <strong>семантичні блоки</strong>, списки та таблиця.
+      </p>
+
+      <p>
+        Я використовую HTML для створення контенту та роблю навігацію між сторінками.
+        Також є <em>виділення важливих фрагментів</em>.
+      </p>
+    </section>
+
+    <section class="section card">
+      <h2>FAQ (Акордеон)</h2>
+
+      <div class="accordion-item">
+        <button class="accordion-btn">Що це за сайт? <span>+</span></button>
+        <div class="accordion-content">
+          <p>Це навчальний HTML/CSS/JS сайт, створений для опанування основ веб-розробки.</p>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <button class="accordion-btn">Що тут є? <span>+</span></button>
+        <div class="accordion-content">
+          <p>Списки, інтерактивна таблиця, форма зворотного зв'язку та валідація на JavaScript.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section card">
+      <h2>Що тут є</h2>
+      <ul>
+        <li>Заголовки та абзаци</li>
+        <li>Списки (ul, ol)</li>
+        <li>Зображення</li>
+        <li>Таблиця</li>
+      </ul>
+
+      <ol>
+        <li>Створити структуру</li>
+        <li>Зробити 4 сторінки</li> 
+        <li>Додати форму</li>
+        <li>Перевірити сайт</li>
+      </ol>
+    </section>
+
+    <section class="section card">
+      <div class="photo-container">
+        <figure>
+          <img
+            src="./assets/img/myphoto.jpg"
+            alt="Моє фото"
+            class="profile-photo"
+          />
+          <figcaption>Рис. 1 — Моє фото</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="card">
+        <h2>Розклад навчання</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>День</th>
+              <th>Предмет</th>
+              <th>Час</th>
+            </tr>
+          </thead>
+          <tbody id="tableBody">
+            <tr>
+              <td>Понеділок</td>
+              <td>Web-програмування</td>
+              <td>10:00–11:30</td>
+            </tr>
+            <tr>
+              <td>Середа</td>
+              <td>Front-end</td>
+              <td>12:00–13:30</td>
+            </tr>
+            <tr>
+              <td>П’ятниця</td>
+              <td>Практика HTML</td>
+              <td>14:00–15:30</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section" style="text-align: center;">
+      <button id="testBtn">Натисни мене 😎</button>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Дмитро Євтушенко</p>
+    </div>
+  </footer>
+
+  <button id="topBtn">↑</button>
+
+</body>
+</html>

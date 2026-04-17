@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Каталог проектів" />
+  <title>Каталог проектів</title>
+
+  <link rel="stylesheet" href="../styles/style.css">
+  <link rel="stylesheet" href="../styles/responsive.css">
+
+  <script src="../js/main.js" defer></script>
+  <script src="../js/catalog.js" defer></script>
+</head>
+
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      
+      <button id="themeBtn" class="theme-toggle" aria-label="Перемкнути тему">
+        <div class="sun-moon-container">
+          <div class="sun-beams"></div>
+          <div class="sun-main"></div>
+        </div>
+      </button>
+
+      <nav>
+        <ul class="nav-list">
+          <li><a href="../index.html">Головна</a></li>
+          <li><a href="./about.html">Про мене</a></li>
+          <li><a href="./catalog.html">Каталог</a></li> 
+          <li><a href="./contact.html">Контакти</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section class="section card">
+      <h1>Наші Проекти</h1>
+
+      <div class="controls" style="margin-bottom: 20px; display: flex; gap: 10px; flex-wrap: wrap;">
+        <input type="text" id="searchInput" placeholder="Пошук за назвою..." style="padding: 8px; flex: 1; min-width: 200px;">
+        
+        <select id="categoryFilter" style="padding: 8px;">
+          <option value="all">Усі категорії</option>
+          <option value="web">Web Development</option>
+          <option value="mobile">Mobile Apps</option>
+          <option value="design">Design</option>
+        </select>
+
+        <select id="sortSelect" style="padding: 8px;">
+          <option value="default">Сортування</option>
+          <option value="price-asc">Від дешевших</option>
+          <option value="price-desc">Від дорожчих</option>
+        </select>
+      </div>
+
+      <div id="loader">⏳ Завантаження проектів...</div>
+      <div id="error-message" style="display:none; color: red;">❌ Не вдалося завантажити дані. Спробуйте пізніше.</div>
+      <div id="empty-result" style="display:none;">🔍 Нічого не знайдено за вашим запитом.</div>
+      
+      <div id="catalog-grid" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 20px;">
+        </div>
+
+      <div style="text-align: center; margin-top: 30px;">
+          <button id="loadMoreBtn" style="display: none;">Показати ще</button>
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Дмитро Євтушенко</p>
+    </div>
+  </footer>
+
+  <button id="topBtn">↑</button>
+
+</body>
+</html>
